@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore with Us — travel and tourism from Redhills, Chennai. Discover Dubai, Singapore, China, Vietnam, Japan, London, Brazil and India with tour packages and easy trip enquiries.">
+  <title>Explore with Us | Travel & Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Explore with Us home">
+      <img class="brand-logo" src="assets/logo.png" alt="Explore with Us" width="900" height="507">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Tour packages</a>
+      <a href="#about">About us</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#booking">Plan a trip <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1>See the world.<br><em>Feel the wonder.</em></h1>
+        <p>From iconic cities to unforgettable escapes, let’s make your next journey one to remember.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#destinations">Explore destinations <span>↗</span></a>
+          <a class="text-link" href="#packages">View tour packages <span>→</span></a>
+        </div>
+        <p class="hero-call">Call or WhatsApp <a href="tel:+918148142825">+91 81481 42825</a></p>
+      </div>
+      <div class="hero-video">
+        <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-label="Explore with Us animated logo">
+          <source src="assets/hero-logo.mp4" type="video/mp4">
+        </video>
+        <button class="video-toggle" id="videoToggle" type="button" aria-label="Pause video">❚❚</button>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div>
+        <span class="eyebrow">TRAVEL BEYOND THE ORDINARY</span>
+        <h2>Every destination<br>has a <em>story.</em></h2>
+      </div>
+      <p class="intro-copy">We bring the world a little closer with inspiring places, thoughtfully planned tours and simple booking. Your only job? Enjoy the journey.</p>
+    </section>
+
+    <section class="destinations section-wrap" id="destinations">
+      <div class="section-heading">
+        <div><span class="eyebrow">WHERE TO NEXT?</span><h2>Popular <em>destinations</em></h2></div>
+        <p>Find a place that speaks to your sense of adventure.</p>
+      </div>
+      <div class="search-row">
+        <label class="search-box"><span>⌕</span><input id="destinationSearch" type="search" placeholder="Search destinations..." aria-label="Search destinations"><kbd>SEARCH</kbd></label>
+        <span class="result-count" id="resultCount">8 places to explore</span>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-name="Dubai"><img src="assets/dubai-beach-walk.jpg" alt="Family walking on a Dubai beach with Atlantis behind" style="object-position:center 70%" loading="lazy"><div class="card-overlay"><span>UNITED ARAB EMIRATES</span><h3>Dubai</h3><p>Sky-high landmarks, beach days and vibrant city life.</p><button class="discover-btn" data-destination="Dubai">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="Singapore"><img src="assets/singapore-family.jpg" alt="Family at Marina Bay, Singapore" style="object-position:60% center" loading="lazy"><div class="card-overlay"><span>SOUTHEAST ASIA</span><h3>Singapore</h3><p>Futuristic skyline, waterfront views and amazing food.</p><button class="discover-btn" data-destination="Singapore">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="China"><img src="assets/china-great-wall.jpg" alt="Family on the Great Wall of China" style="object-position:center 30%" loading="lazy"><div class="card-overlay"><span>EAST ASIA</span><h3>China</h3><p>Great Wall views, rich heritage and energetic cities.</p><button class="discover-btn" data-destination="China">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="Vietnam"><img src="assets/vietnam-golden-bridge-selfie.jpg" alt="Family taking a selfie at the Golden Bridge, Vietnam" style="object-position:40% 35%" loading="lazy"><div class="card-overlay"><span>SOUTHEAST ASIA</span><h3>Vietnam</h3><p>Golden Bridge views, Ha Long Bay and old-town charm.</p><button class="discover-btn" data-destination="Vietnam">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="Japan"><img src="assets/japan-nikko-family.jpg" alt="Family in front of a red bridge in Japan" style="object-position:center 45%" loading="lazy"><div class="card-overlay"><span>EAST ASIA</span><h3>Japan</h3><p>Red bridges, peaceful temples and mountain scenery.</p><button class="discover-btn" data-destination="Japan">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="London"><img src="assets/london-parliament.jpg" alt="Couple at the Houses of Parliament, London" style="object-position:60% center" loading="lazy"><div class="card-overlay"><span>UNITED KINGDOM</span><h3>London</h3><p>Historic landmarks, river views and classic city streets.</p><button class="discover-btn" data-destination="London">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="Brazil"><img src="assets/brazil-rio-family.jpg" alt="Family in front of Christ the Redeemer, Rio de Janeiro" style="object-position:55% center" loading="lazy"><div class="card-overlay"><span>SOUTH AMERICA</span><h3>Brazil</h3><p>Christ the Redeemer, rainforest waterfalls and lively rhythms.</p><button class="discover-btn" data-destination="Brazil">Discover <b>↗</b></button></div></article>
+        <article class="destination-card" data-name="India"><img src="assets/india-kedarnath.jpg" alt="Family at Kedarnath temple with snow mountains" style="object-position:center 40%" loading="lazy"><div class="card-overlay"><span>INDIA</span><h3>India</h3><p>Himalayan temples, pilgrimage trails and group tours.</p><button class="discover-btn" data-destination="India">Discover <b>↗</b></button></div></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No destinations match your search. Try another place.</p>
+    </section>
+
+    <section class="packages-section" id="packages">
+      <div class="section-wrap">
+        <div class="section-heading light-heading">
+          <div><span class="eyebrow light">MADE FOR YOUR KIND OF TRIP</span><h2>Choose your <em>escape.</em></h2></div>
+          <p>Clear options to help you start planning your next adventure.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card"><div class="package-image "><img src="assets/dubai-atlantis-family.jpg" alt="Family on a Dubai beach" loading="lazy"><span>BESTSELLER</span></div><div class="package-body"><div class="package-meta">5 DAYS <i>•</i> 4 NIGHTS</div><h3>Dubai Explorer</h3><p>City highlights, beach time and memorable skyline views.</p><div class="package-bottom"><div><small>Starting from</small><strong>₹45,999</strong><small>/ person</small></div><button class="btn btn-dark select-package" data-package="Dubai Explorer">Select package ↗</button></div></div></article>
+          <article class="package-card"><div class="package-image "><img src="assets/singapore-family.jpg" alt="Family in Singapore" loading="lazy" style="object-position:60% center"><span>FAMILY FAVOURITE</span></div><div class="package-body"><div class="package-meta">4 DAYS <i>•</i> 3 NIGHTS</div><h3>Singapore Holiday</h3><p>Marina Bay views, attractions and waterfront neighbourhoods.</p><div class="package-bottom"><div><small>Starting from</small><strong>₹39,999</strong><small>/ person</small></div><button class="btn btn-dark select-package" data-package="Singapore Holiday">Select package ↗</button></div></div></article>
+          <article class="package-card"><div class="package-image "><img src="assets/japan-nikko-family.jpg" alt="Family on a bridge in Japan" loading="lazy"><span>CULTURE</span></div><div class="package-body"><div class="package-meta">6 DAYS <i>•</i> 5 NIGHTS</div><h3>Japan Discovery</h3><p>Traditional streets, peaceful temples and modern Tokyo.</p><div class="package-bottom"><div><small>Starting from</small><strong>₹69,999</strong><small>/ person</small></div><button class="btn btn-dark select-package" data-package="Japan Discovery">Select package ↗</button></div></div></article>
+          <article class="package-card"><div class="package-image pkg-au"><b>Australia</b><span>ADVENTURE</span></div><div class="package-body"><div class="package-meta">7 DAYS <i>•</i> 6 NIGHTS</div><h3>Australia Adventure</h3><p>Coastal drives, lively cities and extraordinary wildlife.</p><div class="package-bottom"><div><small>Starting from</small><strong>₹89,999</strong><small>/ person</small></div><button class="btn btn-dark select-package" data-package="Australia Adventure">Select package ↗</button></div></div></article>
+        </div>
+        <p class="price-note">*Starting prices per person in INR. Final quotes depend on dates, availability and inclusions.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading"><div><span class="eyebrow">TRAVELLER MOMENTS</span><h2>Moments from our <em>travellers.</em></h2></div><p>Real trips, real smiles. Pick a destination to see more.</p></div>
+      <div class="chip-row" role="group" aria-label="Filter photos by destination"><button type="button" class="chip active" data-filter="All">All</button><button type="button" class="chip" data-filter="Dubai">Dubai</button><button type="button" class="chip" data-filter="Singapore">Singapore</button><button type="button" class="chip" data-filter="China">China</button><button type="button" class="chip" data-filter="Vietnam">Vietnam</button><button type="button" class="chip" data-filter="Japan">Japan</button><button type="button" class="chip" data-filter="London">London</button><button type="button" class="chip" data-filter="Brazil">Brazil</button><button type="button" class="chip" data-filter="India">India</button></div>
+      <div class="gallery-grid" id="galleryGrid"><figure class="gallery-item" data-dest="Dubai"><button type="button" class="gallery-open" data-full="assets/dubai-beach-walk.jpg" data-cap="Family walking along a Dubai beach"><img src="assets/dubai-beach-walk.jpg" alt="Family walking along a Dubai beach" loading="lazy"></button><figcaption>Dubai</figcaption></figure><figure class="gallery-item" data-dest="Singapore"><button type="button" class="gallery-open" data-full="assets/singapore-family.jpg" data-cap="Family at Marina Bay, Singapore"><img src="assets/singapore-family.jpg" alt="Family at Marina Bay, Singapore" loading="lazy"></button><figcaption>Singapore</figcaption></figure><figure class="gallery-item" data-dest="Vietnam"><button type="button" class="gallery-open" data-full="assets/vietnam-golden-bridge-selfie.jpg" data-cap="Family selfie at the Golden Bridge, Vietnam"><img src="assets/vietnam-golden-bridge-selfie.jpg" alt="Family selfie at the Golden Bridge, Vietnam" loading="lazy"></button><figcaption>Vietnam</figcaption></figure><figure class="gallery-item" data-dest="Japan"><button type="button" class="gallery-open" data-full="assets/japan-nikko-family.jpg" data-cap="Family trip in Japan"><img src="assets/japan-nikko-family.jpg" alt="Family trip in Japan" loading="lazy"></button><figcaption>Japan</figcaption></figure><figure class="gallery-item" data-dest="China"><button type="button" class="gallery-open" data-full="assets/china-great-wall.jpg" data-cap="Family on the Great Wall"><img src="assets/china-great-wall.jpg" alt="Family on the Great Wall" loading="lazy"></button><figcaption>China</figcaption></figure><figure class="gallery-item" data-dest="London"><button type="button" class="gallery-open" data-full="assets/london-parliament.jpg" data-cap="Couple at the Houses of Parliament, London"><img src="assets/london-parliament.jpg" alt="Couple at the Houses of Parliament, London" loading="lazy"></button><figcaption>London</figcaption></figure><figure class="gallery-item" data-dest="Brazil"><button type="button" class="gallery-open" data-full="assets/brazil-rio-family.jpg" data-cap="Family with Christ the Redeemer, Rio"><img src="assets/brazil-rio-family.jpg" alt="Family with Christ the Redeemer, Rio" loading="lazy"></button><figcaption>Brazil</figcaption></figure><figure class="gallery-item" data-dest="Dubai"><button type="button" class="gallery-open" data-full="assets/dubai-burj-family.jpg" data-cap="Family with the Dubai skyline"><img src="assets/dubai-burj-family.jpg" alt="Family with the Dubai skyline" loading="lazy"></button><figcaption>Dubai</figcaption></figure><figure class="gallery-item" data-dest="Singapore"><button type="button" class="gallery-open" data-full="assets/singapore-merlion-family.jpg" data-cap="Family at the Merlion, Singapore"><img src="assets/singapore-merlion-family.jpg" alt="Family at the Merlion, Singapore" loading="lazy"></button><figcaption>Singapore</figcaption></figure><figure class="gallery-item" data-dest="Vietnam"><button type="button" class="gallery-open" data-full="assets/vietnam-halong-bay.jpg" data-cap="Friends at Ha Long Bay, Vietnam"><img src="assets/vietnam-halong-bay.jpg" alt="Friends at Ha Long Bay, Vietnam" loading="lazy"></button><figcaption>Vietnam</figcaption></figure><figure class="gallery-item" data-dest="Japan"><button type="button" class="gallery-open" data-full="assets/japan-asakusa-group.jpg" data-cap="Group tour at a temple in Japan"><img src="assets/japan-asakusa-group.jpg" alt="Group tour at a temple in Japan" loading="lazy"></button><figcaption>Japan</figcaption></figure><figure class="gallery-item" data-dest="India"><button type="button" class="gallery-open" data-full="assets/india-kedarnath.jpg" data-cap="Family at Kedarnath"><img src="assets/india-kedarnath.jpg" alt="Family at Kedarnath" loading="lazy"></button><figcaption>India</figcaption></figure><figure class="gallery-item" data-dest="Singapore"><button type="button" class="gallery-open" data-full="assets/singapore-supertrees.jpg" data-cap="Family at the Supertree light show, Singapore"><img src="assets/singapore-supertrees.jpg" alt="Family at the Supertree light show, Singapore" loading="lazy"></button><figcaption>Singapore</figcaption></figure><figure class="gallery-item" data-dest="Vietnam"><button type="button" class="gallery-open" data-full="assets/vietnam-hoi-an-family.jpg" data-cap="Family in Hoi An, Vietnam"><img src="assets/vietnam-hoi-an-family.jpg" alt="Family in Hoi An, Vietnam" loading="lazy"></button><figcaption>Vietnam</figcaption></figure><figure class="gallery-item" data-dest="Dubai"><button type="button" class="gallery-open" data-full="assets/dubai-jumeirah-beach.jpg" data-cap="Family on a Dubai beach"><img src="assets/dubai-jumeirah-beach.jpg" alt="Family on a Dubai beach" loading="lazy"></button><figcaption>Dubai</figcaption></figure><figure class="gallery-item" data-dest="London"><button type="button" class="gallery-open" data-full="assets/london-abbey.jpg" data-cap="Family near Westminster Abbey, London"><img src="assets/london-abbey.jpg" alt="Family near Westminster Abbey, London" loading="lazy"></button><figcaption>London</figcaption></figure><figure class="gallery-item" data-dest="Brazil"><button type="button" class="gallery-open" data-full="assets/brazil-falls-family.jpg" data-cap="Family at a Brazilian waterfall"><img src="assets/brazil-falls-family.jpg" alt="Family at a Brazilian waterfall" loading="lazy"></button><figcaption>Brazil</figcaption></figure><figure class="gallery-item" data-dest="Vietnam"><button type="button" class="gallery-open" data-full="assets/vietnam-castle-group.jpg" data-cap="Group photo at a theme park in Vietnam"><img src="assets/vietnam-castle-group.jpg" alt="Group photo at a theme park in Vietnam" loading="lazy"></button><figcaption>Vietnam</figcaption></figure><figure class="gallery-item" data-dest="Dubai"><button type="button" class="gallery-open" data-full="assets/dubai-atlantis-family.jpg" data-cap="Family day on the beach in Dubai"><img src="assets/dubai-atlantis-family.jpg" alt="Family day on the beach in Dubai" loading="lazy"></button><figcaption>Dubai</figcaption></figure><figure class="gallery-item" data-dest="Singapore"><button type="button" class="gallery-open" data-full="assets/singapore-little-india.jpg" data-cap="Group walking tour in Singapore"><img src="assets/singapore-little-india.jpg" alt="Group walking tour in Singapore" loading="lazy"></button><figcaption>Singapore</figcaption></figure><figure class="gallery-item" data-dest="Vietnam"><button type="button" class="gallery-open" data-full="assets/vietnam-golden-bridge-family.jpg" data-cap="Family at the Golden Bridge, Vietnam"><img src="assets/vietnam-golden-bridge-family.jpg" alt="Family at the Golden Bridge, Vietnam" loading="lazy"></button><figcaption>Vietnam</figcaption></figure><figure class="gallery-item" data-dest="India"><button type="button" class="gallery-open" data-full="assets/india-group-tour.jpg" data-cap="Group tour in the hills"><img src="assets/india-group-tour.jpg" alt="Group tour in the hills" loading="lazy"></button><figcaption>India</figcaption></figure><figure class="gallery-item" data-dest="Dubai"><button type="button" class="gallery-open" data-full="assets/dubai-madinat-selfie.jpg" data-cap="Family selfie in Dubai"><img src="assets/dubai-madinat-selfie.jpg" alt="Family selfie in Dubai" loading="lazy"></button><figcaption>Dubai</figcaption></figure><figure class="gallery-item" data-dest="Dubai"><button type="button" class="gallery-open" data-full="assets/dubai-marina-group.jpg" data-cap="Group photo with the Dubai skyline"><img src="assets/dubai-marina-group.jpg" alt="Group photo with the Dubai skyline" loading="lazy"></button><figcaption>Dubai</figcaption></figure><figure class="gallery-item" data-dest="Singapore"><button type="button" class="gallery-open" data-full="assets/singapore-merlion-selfie.jpg" data-cap="Traveller at the Merlion, Singapore"><img src="assets/singapore-merlion-selfie.jpg" alt="Traveller at the Merlion, Singapore" loading="lazy"></button><figcaption>Singapore</figcaption></figure><figure class="gallery-item" data-dest="India"><button type="button" class="gallery-open" data-full="assets/india-temple-family.jpg" data-cap="Family trip to a temple town"><img src="assets/india-temple-family.jpg" alt="Family trip to a temple town" loading="lazy"></button><figcaption>India</figcaption></figure><figure class="gallery-item" data-dest="India"><button type="button" class="gallery-open" data-full="assets/india-amritsar.jpg" data-cap="Couple visiting a memorial in Amritsar"><img src="assets/india-amritsar.jpg" alt="Couple visiting a memorial in Amritsar" loading="lazy"></button><figcaption>India</figcaption></figure></div>
+    </section>
+    <dialog class="lightbox" id="lightbox"><button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImg" alt=""><p id="lightboxCap"></p></dialog>
+
+    <section class="booking-section section-wrap" id="booking">
+      <div class="booking-copy"><span class="eyebrow">LET'S MAKE IT HAPPEN</span><h2>Your journey<br>starts <em>right here.</em></h2><p>Tell us a little about the trip you have in mind. Our travel team can help you take the next step.</p><div class="booking-perk"><span>✦</span><div><b>Made around you</b><small>Share your preferences and travel plans.</small></div></div><div class="booking-perk"><span>✦</span><div><b>Simple planning</b><small>One enquiry is all it takes to get started.</small></div></div></div>
+      <form class="booking-form" id="bookingForm">
+        <div class="form-top"><span>TRIP ENQUIRY</span><span class="form-step">01 / 01</span></div>
+        <h3>Plan your next trip</h3>
+        <div class="form-grid">
+          <label>Full name<input type="text" id="fullName" name="name" placeholder="Your name" required minlength="2"></label>
+          <label>Email address<input type="email" id="email" name="email" placeholder="you@example.com" required></label>
+          <label class="full-field">Destination<select id="bookingDestination" name="destination" required><option value="">Choose a destination</option><option>Dubai</option><option>Singapore</option><option>China</option><option>Vietnam</option><option>Brazil</option><option>India</option><option>Japan</option><option>London</option><option>Australia</option><option>Egypt</option><option>Somewhere else</option></select></label>
+          <label>Travel date<input type="date" id="travelDate" name="date" required></label>
+          <label>Number of persons<input type="number" id="persons" name="persons" min="1" max="30" value="1" required></label>
+          <label class="full-field">Selected package <input type="text" id="selectedPackage" name="package" placeholder="Optional — choose from tour packages"></label>
+        </div>
+        <button class="btn btn-primary submit-btn" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
+        <p class="form-footnote">Submitting opens WhatsApp with your trip details so our team can reply quickly.</p>
+        <p class="form-message" id="bookingMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-photo"><img src="assets/dubai-beach-walk.jpg" alt="Family walking on the beach in Dubai" loading="lazy" style="object-position:center 60%"><span class="photo-caption">THE WORLD IS WAITING</span></div>
+      <div class="about-copy"><span class="eyebrow">A LITTLE ABOUT US</span><h2>We believe the best things happen <em>out there.</em></h2><p>Explore with Us is a travel and tourism company based in Redhills, Chennai. We help families, friends and groups discover destinations, compare tour packages and plan trips in one easy place.</p><p>Whether you dream of a lively city break, a cultural getaway or a scenic escape, we’re here to help you begin planning with confidence.</p><a class="text-link" href="#contact">Get to know us <span>→</span></a></div>
+    </section>
+
+    <section class="why-section" id="why">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="eyebrow">WHY CHOOSE US</span><h2>Travel that feels <em>easy.</em></h2></div><p>Four reasons travellers plan with us.</p></div>
+        <div class="why-grid">
+          <div><h3>Planned around you</h3><p>Tell us your dates, group size and interests. We shape the trip to fit.</p></div>
+          <div><h3>Clear pricing</h3><p>You see the starting price per person up front. The final quote lists what is included.</p></div>
+          <div><h3>Booking help</h3><p>We guide you through flights, stays and travel documents.</p></div>
+          <div><h3>Support on the way</h3><p>Reach us by call or WhatsApp before, during and after your trip.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="section-heading"><div><span class="eyebrow">WE'RE HERE TO HELP</span><h2>Let's talk <em>travel.</em></h2></div><p>Have a question or a destination in mind? Send us a message.</p></div>
+      <div class="contact-grid">
+        <div class="contact-details"><div class="contact-item"><span>✆</span><div><small>CALL / WHATSAPP</small><b><a href="tel:+918148142825">+91 81481 42825</a></b></div></div><div class="contact-item"><span>✉</span><div><small>EMAIL</small><b><a id="contactEmail" href="mailto:hello@explorewithus.example">hello@explorewithus.example</a></b></div></div><div class="contact-item"><span>⌖</span><div><small>OFFICE</small><b>Redhills, Chennai, Tamil Nadu, India</b></div></div><div class="contact-item"><span>◷</span><div><small>WORKING HOURS</small><b>Monday – Saturday, 9 AM – 6 PM</b></div></div><p class="contact-note">The email address above is a placeholder. Change it in script.js (CONFIG) and in this section before publishing.</p></div>
+        <form class="contact-form" id="contactForm"><label>Your name<input type="text" id="contactName" placeholder="Your name" required></label><label>Phone or email<input type="text" id="contactReach" placeholder="How can we reach you?" required></label><label>Your message<textarea rows="4" id="contactText" placeholder="Tell us how we can help..." required></textarea></label><button class="btn btn-dark" type="submit">Send on WhatsApp ↗</button><p class="form-message" id="contactMessage" role="status"></p></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/logo.png" alt="Explore with Us" width="900" height="507"></a><p>Go somewhere. Find something wonderful.</p><nav class="social" aria-label="Social links"><a id="waLink" href="https://wa.me/918148142825" target="_blank" rel="noopener">WhatsApp</a><a id="igLink" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a id="fbLink" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></nav><span>© <span id="year"></span> Explore With Us. All rights reserved.</span></footer>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open travel assistant">✦ <span>Ask us</span></button>
+  <aside class="chat-panel" id="chatPanel" aria-label="Travel assistant" hidden>
+    <div class="chat-header"><div><b>Travel buddy</b><small>Explore with Us assistant</small></div><button id="chatClose" aria-label="Close chat">×</button></div>
+    <div class="chat-messages" id="chatMessages"><div class="bot-message">Hello! 👋 I can help you explore our destinations and tour packages. What would you like to know?</div></div>
+    <div class="chat-suggestions"><button data-question="Show me tour packages">Tour packages</button><button data-question="How do I book a trip?">How to book?</button></div>
+    <form id="chatForm" class="chat-input"><input id="chatInput" type="text" placeholder="Type your question..." aria-label="Your message" required><button aria-label="Send message">↑</button></form>
+    <small class="chat-disclaimer">Automated assistant. For a quote, call or WhatsApp +91 81481 42825.</small>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
